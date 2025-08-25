@@ -1,0 +1,26 @@
+{
+  "courses_widget.dart": {
+    "old_identifier_name": "CoursesWidget",
+    "new_identifier_name": "CoursesWidget",
+    "type": "W",
+    "is_deleted": false,
+    "current_checksum": "d24074b607fc58434db1bcc589338ef7ac381aee80d2185560fdd92202dae2b8",
+    "original_checksum": "d24074b607fc58434db1bcc589338ef7ac381aee80d2185560fdd92202dae2b8"
+  },
+  "custom_functions.dart": {
+    "old_identifier_name": "CustomFunctions",
+    "new_identifier_name": "CustomFunctions",
+    "type": "F",
+    "is_deleted": false,
+    "current_checksum": "415688756283460139fa2817ca006943c32a3ceb940e28ef903ca9cef86a1b08",
+    "original_checksum": "415688756283460139fa2817ca006943c32a3ceb940e28ef903ca9cef86a1b08"
+  },
+  "pubspec.yaml": {
+    "old_identifier_name": "pubspec.yaml",
+    "new_identifier_name": "pubspec.yaml",
+    "type": "D",
+    "is_deleted": false,
+    "current_checksum": "6d8b8fbdf381aa0845b9883707e843a73f5081330fbf4dd223b323638e31570d",
+    "original_checksum": "6d8b8fbdf381aa0845b9883707e843a73f5081330fbf4dd223b323638e31570d"
+  }
+}
